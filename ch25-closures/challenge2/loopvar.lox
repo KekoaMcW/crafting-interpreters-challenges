@@ -1,0 +1,12 @@
+var first;
+var second;
+var third;
+for (var i = 1; i <= 3; i = i + 1) {
+    fun show() { print i; }
+    if (i == 1) first = show;
+    if (i == 2) second = show;
+    if (i == 3) third = show;
+}
+first();
+second();
+third();

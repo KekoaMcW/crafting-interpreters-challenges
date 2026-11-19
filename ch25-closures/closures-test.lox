@@ -1,0 +1,25 @@
+fun makeCounter() {
+    var count = 0;
+    fun counter() {
+        count = count + 1;
+        return count;
+    }
+    return counter;
+}
+var c1 = makeCounter();
+var c2 = makeCounter();
+print c1();
+print c1();
+print c2();
+
+fun outer() {
+    var x = "outside";
+    fun middle() {
+        fun inner() {
+            print x;
+        }
+        return inner;
+    }
+    return middle;
+}
+outer()()();
