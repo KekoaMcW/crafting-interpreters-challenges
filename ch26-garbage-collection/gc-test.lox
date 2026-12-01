@@ -1,0 +1,20 @@
+fun makeCounter() {
+    var count = 0;
+    fun counter() {
+        count = count + 1;
+        return count;
+    }
+    return counter;
+}
+var c1 = makeCounter();
+print c1();
+print c1();
+var s = "";
+for (var i = 0; i < 50; i = i + 1) { s = s + "ab"; }
+print s;
+var keep = "start";
+for (var i = 0; i < 200000; i = i + 1) {
+    var junk = "garbage " + "string";
+    fun f() { return junk; }
+}
+print keep;
